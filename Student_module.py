@@ -1,0 +1,5 @@
+name=input('Enter name:')
+roll=int(input('Enter roll number:'))
+print('Student registered')
+print(f'Name: {name}')
+print(f'Roll Number: {roll}')
